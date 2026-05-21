@@ -1,0 +1,6 @@
+{
+  "name": "मा. जिल्हाधिकारी व्यवस्थापन प्रणाली",
+  "description": "District Magistrate Office Jalgaon - Professional Command Center and Meeting Scheduler.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
